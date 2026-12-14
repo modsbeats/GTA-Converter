@@ -56,7 +56,7 @@ Do not rename or move the DLL away from the executable.
 1. Clone the repository:
 
 ```bash
-git clone [https://github.com/modsbeats/GTA-Converter.git](https://github.com/modsbeats/GTA-Converter-Los-Santos-RAGE-Engine-Converter.git)
+git clone https://github.com/modsbeats/GTA-Converter-Los-Santos-RAGE-Engine-Converter.git
 cd GTA-Converter-Los-Santos-RAGE-Engine-Converter
 ```
 
